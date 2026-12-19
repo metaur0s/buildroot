@@ -2537,7 +2537,7 @@ N:	Michel Stempin <michel.stempin@wanadoo.fr>
 F:	board/sipeed/licheepi_zero/
 F:	configs/sipeed_licheepi_zero_defconfig
 
-N:	Mika Westerberg <mika.westerberg@linux.intel.com>
+N:	Mika Westerberg <westeri@kernel.org>
 F:	package/tbtools/
 
 N:	Mike Frampton <mikeframpo@gmail.com>
@@ -2571,6 +2571,7 @@ F:	board/zynq/
 F:	board/zynqmp/
 F:	boot/xilinx-embeddedsw/
 F:	boot/xilinx-prebuilt/
+F:	boot/xilinx-scmi-server/
 F:	configs/versal_vck190_defconfig
 F:	configs/versal_vek280_defconfig
 F:	configs/versal_vpk120_defconfig
