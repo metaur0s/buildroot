@@ -5,7 +5,7 @@
 ################################################################################
 
 # NVIDIA drivers now are bundled 64-bit and 32-bit together in one .run file.
-NVIDIA_DRIVER_VERSION = 580.196.07
+NVIDIA_DRIVER_VERSION = 580.196.11
 NVIDIA_DRIVER_SITE = http://download.nvidia.com/XFree86/Linux-x86_64/$(NVIDIA_DRIVER_VERSION)
 NVIDIA_DRIVER_SOURCE = NVIDIA-Linux-x86_64-$(NVIDIA_DRIVER_VERSION).run
 NVIDIA_DRIVER_LICENSE = NVIDIA Software License
@@ -36,19 +36,6 @@ NVIDIA_DRIVER_LIBS_MISC = \
 NVIDIA_DRIVER_LIBS += \
 	$(NVIDIA_DRIVER_LIBS_MISC)
 
-# Those libraries are 'private' libraries requiring an agreement with
-# NVidia to develop code for those libs. There seems to be no restriction
-# on using those libraries (e.g. if the user has such an agreement, or
-# wants to run a third-party program developed under such an agreement).
-ifeq ($(BR2_PACKAGE_NVIDIA_DRIVER_PRIVATE_LIBS),y)
-NVIDIA_DRIVER_LIBS += \
-	libnvidia-fbc.so.$(NVIDIA_DRIVER_VERSION) \
-	libnvidia-ifr.so.$(NVIDIA_DRIVER_VERSION) \
-	libnvidia-ngx.so.$(NVIDIA_DRIVER_VERSION) \
-	libnvidia-opticalflow.so.$(NVIDIA_DRIVER_VERSION) \
-	libnvoptix.so.$(NVIDIA_DRIVER_VERSION)
-endif
-
 # We refer to the destination path; the origin file has no directory component
 NVIDIA_DRIVER_LIBS += \
 	nvidia_drv.so:xorg/modules/drivers/ \
@@ -62,8 +49,6 @@ ifeq ($(BR2_PACKAGE_NVIDIA_DRIVER_CUDA),y)
 NVIDIA_DRIVER_LIBS += \
 	libcuda.so.$(NVIDIA_DRIVER_VERSION) \
 	libcudadebugger.so.$(NVIDIA_DRIVER_VERSION) \
-	libnvcuvid.so.$(NVIDIA_DRIVER_VERSION) \
-	libnvidia-encode.so.$(NVIDIA_DRIVER_VERSION) \
 	libnvidia-gpucomp.so.$(NVIDIA_DRIVER_VERSION) \
 	libnvidia-nvvm.so.$(NVIDIA_DRIVER_VERSION) \
 	libnvidia-ptxjitcompiler.so.$(NVIDIA_DRIVER_VERSION) \
