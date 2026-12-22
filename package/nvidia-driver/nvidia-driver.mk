@@ -61,7 +61,8 @@ endif
 # Build and install the kernel modules if needed
 ifeq ($(BR2_PACKAGE_NVIDIA_DRIVER_MODULE),y)
 
-NVIDIA_DRIVER_MODULES = nvidia nvidia-modeset nvidia-drm nvidia-uvm
+#NVIDIA_DRIVER_MODULES = nvidia nvidia-modeset nvidia-drm nvidia-uvm
+NVIDIA_DRIVER_MODULES = nvidia nvidia-uvm
 
 # They can't do everything like everyone. They need those variables,
 # because they don't recognise the usual variables set by the kernel
