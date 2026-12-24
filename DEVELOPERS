@@ -1236,6 +1236,7 @@ F:	package/lua-inotify/
 F:	package/lpeg/
 F:	package/lpty/
 F:	package/lrandom/
+F:	package/lsb-release-minimal/
 F:	package/lsqlite3/
 F:	package/lua*
 F:	package/lynis/
@@ -3162,6 +3163,7 @@ F:	package/wolfssl/
 N:	Shubham Chakraborty <chakrabortyshubham66@gmail.com>
 F:	package/bash-completion/
 F:	package/ccache/
+F:	package/ccrypt/
 F:	package/dos2unix/
 F:	package/font-awesome/
 F:	package/htop/
@@ -3171,6 +3173,7 @@ F:	package/lsof/
 F:	package/pv/
 F:	package/screenfetch/
 F:	package/unrar/
+F:	package/which/
 F:	package/xterm/
 F:	package/zstd/
 
