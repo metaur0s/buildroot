@@ -231,6 +231,7 @@ F:	docs/website/
 F:	package/apparmor/
 F:	package/corkscrew/
 F:	package/cups/
+F:	package/cups-browsed/
 F:	package/cups-filters/
 F:	package/cutekeyboard/
 F:	package/fail2ban/
@@ -242,17 +243,19 @@ F:	package/imagemagick/
 F:	package/jq/
 F:	package/libapparmor/
 F:	package/libb64/
+F:	package/libcupsfilters/
 F:	package/libdill/
 F:	package/libkcapi/
 F:	package/libp11/
+F:	package/libppd/
 F:	package/libraqm/
-F:	package/mender/
 F:	package/mender-artifact/
 F:	package/mono/
 F:	package/mono-gtksharp3/
 F:	package/monolite/
 F:	package/openjpeg/
 F:	package/p11-kit/
+F:	package/pdfio/
 F:	package/python-can/
 F:	package/python-matplotlib/
 F:	package/python-minimalmodbus/
@@ -265,6 +268,7 @@ F:	package/qt5/qt5coap/
 F:	package/qt5/qt5knx/
 F:	package/qt5/qt5mqtt/
 F:	package/qt6/
+F:	package/rockchip-rkdeveloptool/
 F:	package/rtl8723ds/
 F:	package/rtl8723ds-bt/
 F:	package/sam-ba/
@@ -272,6 +276,7 @@ F:	package/sshguard/
 F:	package/sunwait/
 F:	package/sysdig/
 F:	package/uthash/
+F:	support/misc/Vagrantfile
 F:	support/testing/tests/package/test_qt6.py
 F:	support/testing/tests/package/test_qt6/
 
@@ -568,10 +573,6 @@ F:	support/testing/tests/package/test_perl_html_parser.py
 N:	Bert Outtier <outtierbert@gmail.com>
 F:	board/phyxbe/
 F:	configs/phyxbe_tess_defconfig
-
-N:	Biagio Montaruli <biagio.hkr@gmail.com>
-F:	board/acmesystems/
-F:	configs/acmesystems_*
 
 N:	Bilal Wasim <bilalwasim676@gmail.com>
 F:	board/chromebook/elm/
