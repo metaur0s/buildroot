@@ -281,6 +281,11 @@ F:	package/sunwait/
 F:	package/sysdig/
 F:	package/uthash/
 F:	support/misc/Vagrantfile
+F:	support/testing/tests/package/sample_python_matplotlib.py
+F:	support/testing/tests/package/sample_python_matplotlib_qt6.py
+F:	support/testing/tests/package/sample_python_pyside6.py
+F:	support/testing/tests/package/test_python_matplotlib.py
+F:	support/testing/tests/package/test_python_pyside6.py
 F:	support/testing/tests/package/test_qt6.py
 F:	support/testing/tests/package/test_qt6/
 
@@ -1338,6 +1343,7 @@ F:	board/freescale/imxrt1050evk/
 F:	board/mangopi/mq1rdw2/
 F:	board/olimex/a*
 F:	board/pine64/rockpro64
+F:	board/rockchip/px30-evb/
 F:	configs/amarula_vyasa_rk3288_defconfig
 F:	configs/asus_tinker_rk3288_defconfig
 F:	configs/bananapi_m2_berry_defconfig
@@ -1347,6 +1353,7 @@ F:	configs/imx6ullevk_defconfig
 F:	configs/imxrt1050-evk_defconfig
 F:	configs/mangopi_mq1rdw2_defconfig
 F:	configs/olimex_a*
+F:	configs/rockchip_px30_evb_defconfig
 F:	configs/rockpro64_defconfig
 F:	package/at/
 F:	package/bind/
